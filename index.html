@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MuGustin | Portfolio IA</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --gold: #d4af37;
+            --dark-red: #8b0000;
+            --deep-black: #0a0a0a;
+        }
+        body {
+            background-color: var(--deep-black);
+            color: #e5e7eb;
+            font-family: 'Inter', sans-serif;
+            scroll-behavior: smooth;
+        }
+        h1, h2, h3, .font-fantasy {
+            font-family: 'Cinzel', serif;
+        }
+        .gold-gradient {
+            background: linear-gradient(135deg, #d4af37 0%, #fcf6ba 45%, #bf953f 70%, #8f6b29 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .border-gold {
+            border: 1px solid rgba(212, 175, 55, 0.3);
+        }
+        .hero-overlay {
+            background: linear-gradient(to bottom, rgba(10, 10, 10, 0.2), rgba(10, 10, 10, 1));
+        }
+        .card-bg {
+            background: rgba(20, 20, 20, 0.8);
+            backdrop-filter: blur(10px);
+        }
+        .red-glow:hover {
+            box-shadow: 0 0 15px rgba(139, 0, 0, 0.6);
+        }
+        /* Estilo personalizado para el reproductor de audio */
+        audio::-webkit-media-controls-panel {
+            background-color: #1a1a1a;
+        }
+        audio::-webkit-media-controls-current-time-display,
+        audio::-webkit-media-controls-time-remaining-display {
+            color: var(--gold);
+        }
+    </style>
+</head>
+<body class="overflow-x-hidden">
+
+    <!-- Navegación -->
+    <nav class="fixed w-full z-50 bg-black/80 border-b border-gold py-4 px-6 flex justify-between items-center">
+        <div class="text-2xl font-fantasy gold-gradient font-bold">MUGUSTIN</div>
+        <div class="hidden md:flex space-x-8 text-sm uppercase tracking-widest font-semibold">
+            <a href="#intro" class="hover:text-[var(--gold)] transition">Inicio</a>
+            <a href="#ia-texto" class="hover:text-[var(--gold)] transition">Concepto</a>
+            <a href="#ia-imagen" class="hover:text-[var(--gold)] transition">Identidad</a>
+            <a href="#ia-audio" class="hover:text-[var(--gold)] transition">Audio</a>
+            <a href="#diseno" class="hover:text-[var(--gold)] transition">Diseño</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header id="intro" class="relative h-screen flex items-center justify-center text-center px-4">
+        <div class="absolute inset-0 z-0">
+            <img src="https://images.unsplash.com/photo-1514539079130-25950c84af65?auto=format&fit=crop&q=80&w=2069" alt="Fondo de Castillo de Fantasía" class="w-full h-full object-cover opacity-40">
+            <div class="absolute inset-0 hero-overlay"></div>
+        </div>
+        <div class="relative z-10 max-w-4xl">
+            <h1 class="text-5xl md:text-7xl mb-4 gold-gradient">MuGustin: El Renacimiento</h1>
+            <p class="text-xl md:text-2xl text-gray-400 mb-8 italic">Portfolio de "Introducción a la IA" - Un viaje de conceptualización moderna.</p>
+            <div class="p-6 border-gold card-bg rounded-lg max-w-2xl mx-auto">
+                <h3 class="text-[var(--gold)] mb-2 uppercase tracking-widest font-bold">Objetivo del Proyecto</h3>
+                <p class="text-gray-300 leading-relaxed">
+                    Integrar herramientas de Inteligencia Artificial Generativa para rediseñar y expandir el universo de Mu Online, transformándolo en una experiencia de fantasía oscura contemporánea bajo el nombre 'MuGustin'.
+                </p>
+            </div>
+        </div>
+    </header>
+
+    <!-- IA de Texto -->
+    <section id="ia-texto" class="py-20 px-6 max-w-6xl mx-auto">
+        <h2 class="text-3xl md:text-4xl text-center mb-16 gold-gradient">Concepto con IA Generativa</h2>
+        <div class="grid md:grid-cols-2 gap-12 items-start">
+            <div class="space-y-6">
+                <div class="p-6 bg-blue-900/10 border-l-4 border-blue-500 rounded-r-lg">
+                    <span class="text-xs font-bold text-blue-400 uppercase">Prompt (Gemini)</span>
+                    <p class="mt-2 text-gray-300 italic">"Actúa como un game designer experto. Propón una mecánica innovadora para un servidor de Mu Online llamado MuGustin que utilice el concepto de 'Corrupción de los Antiguos' para eventos dinámicos en el mapa de Lorencia."</p>
+                </div>
+            </div>
+            <div class="p-8 card-bg border border-gold rounded-xl">
+                <span class="text-xs font-bold text-[var(--gold)] uppercase tracking-widest">Respuesta de la IA</span>
+                <p class="mt-4 text-gray-300 leading-relaxed">
+                    "Para MuGustin, propongo el sistema <strong>'Ecos del Abismo'</strong>. Lorencia dejará de ser una zona segura estática. Mediante un algoritmo de dificultad dinámica, la IA generará grietas temporales donde los monstruos clásicos mutan visual y estadísticamente. Los jugadores no solo defienden la ciudad, sino que deben recolectar 'Fragmentos de Memoria' para restaurar el portal, obteniendo ítems exclusivos con skins generadas por procedimientos..."
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- IA de Imagen (Galería Real) -->
+    <section id="ia-imagen" class="py-20 bg-neutral-900/50">
+        <div class="max-w-6xl mx-auto px-6">
+            <h2 class="text-3xl md:text-4xl text-center mb-16 gold-gradient">Identidad Visual</h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Item 1: Armadura -->
+                <div class="group relative overflow-hidden rounded-lg border-gold red-glow transition-all duration-300">
+                    <img src="./img/imagen1.png" alt="Diseño de Armadura de Caballero Oscuro" class="w-full h-80 object-cover group-hover:scale-110 transition-transform duration-500">
+                    <div class="absolute inset-0 bg-black/80 p-6 flex flex-col justify-end opacity-0 group-hover:opacity-100 transition-opacity">
+                        <p class="text-[var(--gold)] text-sm font-bold">Concepto: Armadura Dark Knight</p>
+                        <p class="text-xs text-white mt-2">Prompt: Full body portrait of a dark knight in ornate black and gold armor, glowing red eyes, dark fantasy style, highly detailed.</p>
+                    </div>
+                </div>
+                <!-- Item 2: Mapa -->
+                <div class="group relative overflow-hidden rounded-lg border-gold red-glow transition-all duration-300">
+                    <img src="./img/imagen2.png" alt="Mapa de Ciudad Medieval Oscura" class="w-full h-80 object-cover group-hover:scale-110 transition-transform duration-500">
+                    <div class="absolute inset-0 bg-black/80 p-6 flex flex-col justify-end opacity-0 group-hover:opacity-100 transition-opacity">
+                        <p class="text-[var(--gold)] text-sm font-bold">Concepto: Lorencia Oscura</p>
+                        <p class="text-xs text-white mt-2">Prompt: Dark medieval city ruins, gothic architecture, red nebula sky, aerial view, concept art for video game.</p>
+                    </div>
+                </div>
+                <!-- Item 3: Logo/Emblema -->
+                <div class="group relative overflow-hidden rounded-lg border-gold red-glow transition-all duration-300">
+                    <img src="./img/imagen3.png" alt="Emblema de Dragón Dorado" class="w-full h-80 object-cover group-hover:scale-110 transition-transform duration-500">
+                    <div class="absolute inset-0 bg-black/80 p-6 flex flex-col justify-end opacity-0 group-hover:opacity-100 transition-opacity">
+                        <p class="text-[var(--gold)] text-sm font-bold">Concepto: Emblema MuGustin</p>
+                        <p class="text-xs text-white mt-2">Prompt: Minimalist game logo design, letter 'M' combined with dragon wings, metallic gold texture, black background.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- IA de Audio -->
+    <section id="ia-audio" class="py-20 px-6 max-w-4xl mx-auto text-center">
+        <h2 class="text-3xl md:text-4xl mb-8 gold-gradient">Experiencia Sonora</h2>
+        <p class="text-gray-400 mb-12">Trailer narrativo generado con <span class="text-white font-bold">Google AI Studio</span>.</p>
+        
+        <div class="p-8 border-gold card-bg rounded-2xl flex flex-col items-center gap-6">
+            <div class="w-full">
+                <h4 class="text-[var(--gold)] font-bold mb-4 uppercase tracking-widest">Escuchar Trailer</h4>
+                <!-- INSERTAR AQUÍ TU AUDIO DE GOOGLE AI STUDIO -->
+                <audio controls class="w-full max-w-md mx-auto">
+                    <source src="./audio/voz1.wav" type="audio/wav">
+                    Tu navegador no soporta el elemento de audio.
+                </audio>
+            </div>
+            <div class="text-left w-full border-t border-gold/20 pt-6">
+                <h4 class="text-[var(--gold)] font-bold mb-2">Narrativa del Trailer:</h4>
+                <p class="text-sm italic text-gray-400 leading-relaxed">
+                    "Los antiguos han despertado. MuGustin no es solo un reino, es tu última oportunidad de redención. 
+                    Las sombras de Lorencia susurran tu nombre... ¿Tendrás el valor de enfrentar la corrupción? 
+                    Prepárate para la oscuridad."
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Diseño y Estética -->
+    <section id="diseno" class="py-20 bg-black">
+        <div class="max-w-6xl mx-auto px-6">
+            <h2 class="text-3xl md:text-4xl text-center mb-16 gold-gradient">Diseño y Estética</h2>
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="p-6 border-gold card-bg rounded-lg">
+                    <div class="flex gap-2 mb-4">
+                        <div class="w-8 h-8 rounded bg-black border border-gray-600"></div>
+                        <div class="w-8 h-8 rounded bg-[#d4af37]"></div>
+                        <div class="w-8 h-8 rounded bg-[#8b0000]"></div>
+                    </div>
+                    <h3 class="text-[var(--gold)] mb-2 font-bold uppercase">Paleta de Colores</h3>
+                    <p class="text-xs text-gray-400">Negros profundos para el vacío, dorados para la elegancia de los items legendarios y rojos oscuros para representar la sangre y la batalla.</p>
+                </div>
+                <div class="p-6 border-gold card-bg rounded-lg">
+                    <h3 class="text-2xl font-fantasy mb-4">Cinzel & Inter</h3>
+                    <h3 class="text-[var(--gold)] mb-2 font-bold uppercase">Tipografía</h3>
+                    <p class="text-xs text-gray-400">Cinzel para títulos evocando runas medievales, e Inter para legibilidad moderna en contenidos descriptivos.</p>
+                </div>
+                <div class="p-6 border-gold card-bg rounded-lg">
+                    <div class="text-4xl mb-4 text-[var(--gold)]">⚔️</div>
+                    <h3 class="text-[var(--gold)] mb-2 font-bold uppercase">Coherencia Visual</h3>
+                    <p class="text-xs text-gray-400">Uso de sombras suaves y gradientes metálicos para simular la interfaz de un videojuego AAA moderno.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="py-10 border-t border-gold text-center text-gray-500 text-sm">
+        <p>Portfolio MuGustin - Materia: Introducción a la IA - 2024</p>
+    </footer>
+
+</body>
+</html>
